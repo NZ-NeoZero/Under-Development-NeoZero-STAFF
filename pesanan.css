@@ -1,0 +1,29 @@
+/* Halaman pesanan: tema es terang */
+body.o{background:linear-gradient(180deg,#EEF8FF,#D5ECFC 55%,#EEF8FF)}
+.o main>section{max-width:none}
+.oh{--b1:rgba(79,182,242,.45);--b2:rgba(160,120,255,.28);--b3:rgba(0,220,200,.2)}
+.oh h1{font-size:clamp(32px,5vw,60px)}
+.eyebrow{margin-bottom:14px;font:800 12px 'Unbounded',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#1478C0}
+#form h2::before{content:"📝"}#cara h2::before{content:"🪜"}#qr h2::before{content:"📲"}#tanya h2::before{content:"💬"}
+.nav nav a[href="#form"]::before{content:"📝"}.nav nav a[href="#cara"]::before{content:"🪜"}.nav nav a[href="#qr"]::before{content:"📲"}.nav nav a[href="#tanya"]::before{content:"💬"}
+.ogrid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start;margin-top:22px}
+.ocard,.osum,.qrc{padding:28px;border-radius:26px;background:#fff;border:1px solid var(--ice);box-shadow:0 24px 50px -32px rgba(10,37,64,.5)}
+.ocard{display:grid;gap:18px}
+.ocard label,.ocard .lbl{display:block;font-weight:800;font-size:14px;color:var(--ink)}
+.ocard input,.ocard select,.ocard textarea{display:block;width:100%;margin-top:8px;padding:12px 14px;border-radius:14px;border:2px solid var(--ice);background:var(--snow);font:600 15px 'Plus Jakarta Sans',sans-serif;color:var(--text)}
+.ocard input:focus,.ocard select:focus,.ocard textarea:focus{outline:none;border-color:var(--sky)}
+.ocard .qty{display:inline-flex;margin-top:8px;background:var(--snow);border:2px solid var(--ice)}
+.osum{position:static}
+@media(min-width:861px) and (min-height:860px){.osum{position:sticky;top:90px}}
+.osum img{display:block;width:100%;height:auto;max-height:300px;margin-bottom:14px;padding:8px;border-radius:18px;object-fit:contain;background:linear-gradient(135deg,var(--snow),var(--ice))}
+.osum h3{margin-bottom:10px}
+#o-dl{display:grid;gap:8px;margin:0 0 14px}
+#o-dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:12px;background:var(--snow);font-size:14px}
+#o-dl dt{font-weight:800}
+#o-dl dd{margin:0;text-align:right;color:#4A5C64;word-break:break-word}
+.osum .btn{width:100%;margin-top:8px;text-align:center}
+.osum .msg{min-height:1.6em;margin-top:10px}
+.qrc{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-top:20px}
+.qrc img{width:180px;height:180px;border:8px solid #fff;border-radius:16px;box-shadow:0 14px 34px -18px rgba(10,37,64,.5);image-rendering:pixelated}
+.qrc h3{margin-bottom:8px}.qrc .btn{margin-top:14px}
+@media(max-width:860px){.ogrid,.qrc{grid-template-columns:1fr}.osum{position:static}.qrc img{margin:auto}}

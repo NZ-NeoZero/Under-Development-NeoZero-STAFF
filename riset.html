@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#071A2B">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NeoZero™">
+<title>Riset & Model Bisnis – NeoZero™</title>
+<meta name="description" content="Hasil kuesioner, model bisnis, SWOT, dan rencana pengembangan cooler handphone NeoZero™.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="riset.css">
+<link rel="stylesheet" href="fx.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='55' fill='%230A2236' stroke='%234FB6F2' stroke-width='5'/%3E%3Cg fill='none' stroke='%237FD4FF' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='26,82 35,40 57,80 66,38'/%3E%3Cpolyline points='68,40 94,40 70,80 98,80'/%3E%3C/g%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+
+</head>
+<body class="r">
+<div id="prog"></div>
+
+<header class="nav">
+  <a class="brand" href="index.html">NeoZero™</a>
+  <nav id="spy"><a href="#ringkasan">Ringkasan</a><a href="#survei">Survei</a><a href="#bmc">Model bisnis</a><a href="#swot">SWOT</a><a href="#uji">Uji teknis</a><a href="#rencana">Rencana</a><a href="#galeri">Galeri</a></nav>
+  <a class="btn" href="index.html#pesan">Pesan</a>
+</header>
+
+<main>
+<section class="rh spot" id="ringkasan" data-snow="#7FD4FF">
+  <div class="hbrand"><span data-logo="lg"></span><div><b>NEOZERO™</b><small>Zero Latency, Zero Problem</small></div></div>
+    <p class="eyebrow">NeoZero™ · Analisis Produk &amp; Riset Pasar · 2026</p>
+  <h1>Data di balik NeoZero™</h1>
+  <p class="lead">Hasil kuesioner, model bisnis, SWOT, dan rencana pengembangan cooler handphone NeoZero™ dalam satu dashboard interaktif.</p>
+  <div class="art" aria-hidden="true"><span>🌡️</span><span>📊</span><span>🧊</span><span>📱</span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="warn"><b>Baca ini dulu.</b> Kuesioner hanya diisi 9 responden (semuanya berusia 18–24 tahun) dan mengukur minat, bukan performa produk. Klaim seperti penurunan suhu 15°C–25°C belum dibuktikan lewat uji sebelum–sesudah yang terdokumentasi.</div>
+</section>
+
+<section id="survei">
+  <h2>Suara responden</h2>
+  <p class="lead">Pilih filter, lalu lihat semua grafik berubah langsung. Hasilnya indikatif, bukan gambaran seluruh pasar.</p>
+  <div class="filters" id="filters"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="panels" id="panels"></div>
+  <h3>💬 Saran responden</h3>
+  <div class="quotes" id="quotes"></div>
+</section>
+
+<section id="bmc">
+  <h2>Business Model Canvas</h2>
+  <p class="lead">Klik salah satu blok untuk melihat isinya.</p>
+  <div class="bmc" id="bmcg"></div>
+  <div class="detail" id="bmcd"></div>
+  <button class="btn ghost" data-img="assets/bmc.jpg">Lihat kanvas aslinya</button>
+</section>
+
+<section id="swot">
+  <h2>SWOT &amp; strategi TOWS</h2>
+  <p class="lead">Pilih strategi untuk menyorot kuadran SWOT yang dipakai.</p>
+  <div class="tows" id="tows"></div>
+  <p class="detail" id="towd"></p>
+  <div class="swot" id="swotg"></div>
+</section>
+
+<section id="uji">
+  <h2>Uji teknis sebelum klaim dipublikasikan</h2>
+  <p class="lead">Centang uji yang sudah dilakukan. NeoZero™ baru layak menjanjikan angka suhu setelah semuanya terdokumentasi.</p>
+  <div class="meter"><u id="mbar"></u></div>
+  <p class="count" id="mtxt"></p>
+  <div class="checks" id="checks"></div>
+  <h3>✨ Fitur yang direncanakan</h3>
+  <div id="feats"></div>
+  <h3>🧰 Bahan yang tercantum di rencana bisnis</h3>
+  <div class="pills" id="bahan"></div>
+  <p class="note">Spesifikasi, jumlah, dan biaya tiap bahan perlu dipastikan lewat rancangan teknis dan bill of materials (BOM).</p>
+</section>
+
+<section id="rencana">
+  <h2>Rencana pengembangan</h2>
+  <h3>🗓️ Rencana aksi 90 hari</h3>
+  <label class="range">Minggu ke-<b id="wk">1</b><input id="wks" type="range" min="1" max="12" value="1"></label>
+  <div class="phases" id="phases"></div>
+  <div class="detail" id="phd"></div>
+
+  <h3>🏁 Prioritas rekomendasi</h3>
+  <div class="pills" id="pf"></div>
+  <div class="recs" id="recs"></div>
+
+  <h3>🔭 Visi bisnis jangka panjang</h3>
+  <div class="pills" id="vt"></div>
+  <div class="detail" id="vd"></div>
+
+  <h3>♻️ Komitmen ramah lingkungan</h3>
+  <div class="eco" id="eco"></div>
+</section>
+
+<section id="galeri">
+  <h2>Galeri</h2>
+  <p class="lead">Klik gambar untuk memperbesar.</p>
+  <div class="gal">
+    <button data-img="assets/prototipe-merah.jpg"><img src="assets/prototipe-merah.jpg" alt="Prototipe NeoZero™ dengan penutup kipas merah"><span>🔴 Prototipe versi merah</span></button>
+    <button data-img="assets/prototipe-hitam.jpg"><img src="assets/prototipe-hitam.jpg" alt="Prototipe NeoZero™ versi hitam dengan display digital"><span>⚫ Prototipe versi hitam</span></button>
+    <button data-img="assets/bmc.jpg"><img src="assets/bmc.jpg" alt="Business Model Canvas NeoZero™"><span>🧩 Business Model Canvas</span></button>
+  </div>
+</section>
+<section class="choose" data-choose></section>
+</main>
+
+<footer>
+  <p>Disusun oleh Muhammad Randy Algifari, Laurentius Daniel Cahyono, dan Ramdan Tri Laksono.</p>
+  <p>Sumber: kuesioner (9 responden), rencana bisnis start-up, dan analisis produk NeoZero™ 2026. Nama responden tidak ditampilkan. · <a href="index.html">Kembali ke halaman produk</a></p>
+</footer>
+
+<dialog id="lb"><button id="lbx" aria-label="Tutup">×</button><img alt=""></dialog>
+
+<script src="data.js"></script>
+<script src="riset.js"></script>
+<script src="fx.js"></script>
+<script src="polish.js"></script>
+</body>
+</html>

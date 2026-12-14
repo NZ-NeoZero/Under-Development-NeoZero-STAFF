@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#071A2B">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NeoZero™">
+<title>Pesanan – NeoZero™ Cooler</title>
+<meta name="description" content="Isi detail pesanan NeoZero™ Cooler, cek ringkasannya, lalu kirim pesanan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="pesanan.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='55' fill='%230A2236' stroke='%234FB6F2' stroke-width='5'/%3E%3Cg fill='none' stroke='%237FD4FF' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='26,82 35,40 57,80 66,38'/%3E%3Cpolyline points='68,40 94,40 70,80 98,80'/%3E%3C/g%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="o">
+<div id="prog"></div>
+<header class="nav">
+  <a class="brand" href="index.html">NeoZero™</a>
+  <nav><a href="#form">Detail</a><a href="#cara">Cara pesan</a><a href="#qr">QR</a><a href="#tanya">Tanya jawab</a></nav>
+  <a class="btn" href="#form">Pesan</a>
+</header>
+
+<main>
+<section class="oh spot" id="top" data-snow="#4FB6F2">
+  <p class="eyebrow">🛒 Pesanan · NeoZero™ Cooler</p>
+  <h1>Pesan NeoZero™ Cooler</h1>
+  <p class="lead">Isi detail pesananmu, cek ringkasannya, lalu kirim lewat tombol pemesanan. Harga dan stok dikonfirmasi langsung oleh tim kami.</p>
+  <ul class="legend ol"><li>💬 Dibalas lewat chat</li><li>📱 Cek kecocokan tipe HP</li><li>💰 Info harga &amp; stok</li></ul>
+</section>
+
+<section class="ob" id="form">
+  <h2>Detail pesanan</h2>
+  <div class="ogrid">
+    <div class="ocard">
+      <label>👤 Nama<input id="o-nm" placeholder="Nama kamu (opsional)"></label>
+      <label>🔢 Jumlah<div class="qty"><button id="o-qm" aria-label="Kurangi">−</button><b id="o-qv">1</b><button id="o-qp" aria-label="Tambah">+</button></div></label>
+      <label>📱 Tipe HP<input id="o-hp" placeholder="mis. Redmi Note 12"></label>
+      <label>🎮 Game utama<select id="o-g"><option>Mobile Legends</option><option>Free Fire</option><option>PUBG Mobile</option><option>Genshin Impact</option><option>Game lainnya</option></select></label>
+      <div class="lbl">🔥 Keluhan HP kamu<div class="pills" id="o-k"></div></div>
+      <label>📝 Catatan<textarea id="o-n" rows="3" placeholder="Pertanyaan atau permintaan khusus (opsional)"></textarea></label>
+    </div>
+    <aside class="osum">
+      <img src="assets/neo-zero-product.jpg" alt="NeoZero™ Cooler">
+      <h3>🧾 Ringkasan pesanan</h3>
+      <dl id="o-dl"></dl>
+      <p class="note" id="o-hint"></p>
+      <a class="btn" id="o-send" href="#" target="_blank" rel="noopener">Kirim pesanan</a>
+      <button class="btn ghost" id="o-copy">📋 Salin ringkasan</button>
+      <p class="msg" id="o-toast" aria-live="polite"></p>
+    </aside>
+  </div>
+</section>
+
+<section id="cara">
+  <h2>Cara pesan</h2>
+  <div class="steps"><div><b>📝</b>1. Isi detail pesanan di formulir</div><div><b>🧾</b>2. Cek ringkasan di kartu sebelah kanan</div><div><b>💬</b>3. Tekan “Kirim pesanan” dan lanjutkan chat dengan tim kami</div></div>
+</section>
+
+<section id="qr">
+  <h2>Scan QR</h2>
+  <div class="qrc"><img src="assets/qr-neo-zero.png" alt="QR code NeoZero™"><div><h3>📲 Lebih mudah dari HP lain</h3><p>Arahkan kamera HP ke QR ini untuk membuka tautan NeoZero™.</p><a class="btn ghost" href="https://q.me-qr.com/qt2re5tr" target="_blank" rel="noopener">Buka tautan langsung</a></div></div>
+</section>
+
+<section class="faq" id="tanya">
+  <h2>Tanya jawab pesanan</h2>
+  <details><summary>Cocok buat HP saya?</summary><p>Tulis tipe HP-mu di formulir. Tim kami bantu cek kecocokannya saat membalas.</p></details>
+  <details><summary>Berapa harga dan stoknya?</summary><p>Harga dan stok terbaru dikonfirmasi langsung oleh tim kami lewat chat.</p></details>
+  <details><summary>Bagaimana cara memesan?</summary><p>Isi detail di atas, tekan “Kirim pesanan”, lalu lanjutkan percakapan dengan tim kami.</p></details>
+</section>
+
+<section class="choose" data-choose></section>
+</main>
+
+<footer>© 2026 NeoZero™. Zero Latency, Zero Problem · <a href="index.html" style="color:inherit">🏠 Beranda</a> · <a href="riset.html" style="color:inherit">📊 Riset</a></footer>
+
+<script src="config.js"></script>
+<script src="pesanan.js"></script>
+<script src="fx.js"></script>
+<script src="polish.js"></script>
+</body>
+</html>

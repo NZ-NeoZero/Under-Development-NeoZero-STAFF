@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek Gambar – NeoZero™</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:32px auto;padding:0 16px;color:#17324A;background:#EEF8FF}h1{font-size:24px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}td,th{padding:10px 12px;border-bottom:1px solid #D5ECFC;text-align:left}.ok{color:#0a8f4d;font-weight:700}.no{color:#c92a2a;font-weight:700}code{background:#D5ECFC;padding:2px 6px;border-radius:6px}.box{padding:14px 18px;border-radius:14px;background:#fff;margin:16px 0}</style></head>
+<body>
+<h1>🔎 Cek gambar NeoZero™</h1>
+<p>Halaman ini mengecek apakah semua gambar berhasil dimuat dari alamat website Anda.</p>
+<p>Alamat: <code id="u"></code></p>
+<table id="t"><tr><th>File</th><th>Status</th></tr></table>
+<div class="box" id="s">Memeriksa…</div>
+<p><a href="index.html">← Kembali ke website</a></p>
+<script>
+document.getElementById('u').textContent = location.href;
+const files = ['assets/neo-zero-product.jpg','assets/prototipe-merah.jpg','assets/prototipe-hitam.jpg','assets/bmc.jpg','assets/qr-neo-zero.png','assets/icon-192.png','assets/icon-512.png'];
+let bad = 0, done = 0;
+files.forEach(f => {
+  const tr = document.createElement('tr'); tr.innerHTML = '<td><code></code></td><td>…</td>'; tr.querySelector('code').textContent = f; document.getElementById('t').appendChild(tr);
+  const i = new Image();
+  i.onload = () => { tr.lastChild.innerHTML = '<span class="ok">✅ Ada</span>'; end(); };
+  i.onerror = () => { bad++; tr.lastChild.innerHTML = '<span class="no">❌ Tidak ditemukan</span>'; end(); };
+  i.src = f + '?t=' + Date.now();
+});
+function end() {
+  if (++done < files.length) return;
+  document.getElementById('s').innerHTML = bad
+    ? '<b class="no">Ada ' + bad + ' gambar yang belum terunggah.</b><br>Upload ulang <b>folder <code>assets</code></b> (seluruh isinya) ke repository, di tempat yang sama dengan <code>index.html</code>. Website tetap menampilkan gambar cadangan, tetapi sebaiknya foldernya dilengkapi.'
+    : '<b class="ok">Semua gambar aman ✅</b>';
+}
+</script></body></html>
