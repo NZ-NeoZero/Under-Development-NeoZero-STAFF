@@ -7,7 +7,7 @@ const kpis = [
   { v: 9, s: '', l: 'responden kuesioner, semuanya usia 18–24 tahun' },
   { v: 4, s: ' / 9', l: 'mengalami overheating setiap hari (44%)' },
   { v: 9, s: ' / 9', l: 'terganggu oleh performa turun atau lag saat HP panas' },
-  { v: 7, s: ' / 9', l: 'memilih harga wajar Rp100.000–Rp175.000' }
+  { v: 7, s: ' / 9', l: 'memilih harga wajar Rp NULL–Rp NULL' }
 ];
 kpis.forEach((k, ki) => {
   const d = el('div', 'kpi', '<i class="ki">' + ['👥', '🔥', '🐌', '💰'][ki] + '</i><b>0</b><span></span>');
