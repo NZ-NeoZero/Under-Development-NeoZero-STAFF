@@ -20,8 +20,8 @@
     sp.id = 'splash';
     sp.innerHTML = logo('xl') + '<b>NEOZERO™</b><small class="slg"><span>Zero Latency,</span> <span>Zero Problem</span></small><span class="ldr"><u></u></span>';
     document.body.appendChild(sp);
-    setTimeout(() => sp.classList.add('out'), 1400);
-    setTimeout(() => sp.remove(), 2100);
+    setTimeout(() => sp.classList.add('out'), 5000);
+    setTimeout(() => sp.remove(), 5600);
   }
 
   /* Navigasi antar halaman: pilihan Beranda / Riset / Pesanan + tombol kembali */
